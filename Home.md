@@ -1,3 +1,3 @@
-[Otra](Documento de diseño del Juego)
+[Otra](Doc)
 
 [Algo](Documento de diseño del Juego)
